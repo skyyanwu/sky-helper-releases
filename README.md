@@ -13,10 +13,12 @@
 
 ## 下载
 
-到 Releases 页下载最新 `sky-helper-<版本号>.apk`。
+直接点仓库根目录的安装包：
+
+- [sky-helper-2.4.9-signed.apk](./sky-helper-2.4.9-signed.apk) ← 最新
 
 - 最低系统：Android 8.0（API 26）
-- 首个版本：v2.4.9（versionCode 23）
+- 当前版本：v2.4.9（versionCode 23），4.4 MB
 
 ## 安装
 
